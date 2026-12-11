@@ -93,15 +93,25 @@ main h2 {
 }
 .about-text p {
     text-align: left;
-    font-size: 15px;
+    font-size: 20px;
     font-weight: 400;
-    margin-top: 50px;
+    margin-top: 20px;
 }
 .about-text a {
     text-align: left;
     font-size: 15px;
     font-weight: 400;
-    
+    margin-left: 0;
+}
+
+.skill {
+    width: 1080px;
+    margin: auto;
+    background-color: ;
+    display: flex;
+}
+.skill-item p {
+    font-size: 15px;
 }
 .skill-item img {
     width: 50px;
