@@ -74,6 +74,7 @@ body {
 main h2 {
     font-weight: 700;
     position: sticky;
+    margin: 20px 0 20px 0;
 }
 .about-card {
     justify-content: center;
@@ -107,12 +108,52 @@ main h2 {
 .skill {
     width: 1080px;
     margin: auto;
-    background-color: ;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+.skill-item {
+    width: 350px;
+    height: 165px;
+    border: 3px solid #1e90ff;
+    border-radius: 5px;
+    backdrop-filter: (12px);
+    box-shadow: 12px rgba(0, 0, 0, 0.35);
+    padding: 5px 3px 5px 3px;
 }
 .skill-item p {
     font-size: 15px;
+    text-align: left;
 }
 .skill-item img {
     width: 50px;
+    height: 50px;
+}
+#sql img {
+    width: 70px;
+    height: auto;
+}
+#sql p {
+    margin-top: 15px;
+}
+
+.cert-grid {
+    width: 900px;
+    height: 300px;
+    margin: 0;
+    padding: 0;
+    margin-top: 15px;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+.cert-card {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #1e90ff;
+}
+.cert-card img {
+    width: 100px;
+    border: 1px solid #1e90ff;
+    padding: 3px;
 }
