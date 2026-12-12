@@ -40,9 +40,8 @@ body {
     top: 0;
     z-index: 1000;
     justify-content: center;
-    animation: pop 0.01s;
-    animation-timeline: view();
-    animation-range: entry 0 cover 50%;
+    animation: pop 1s;
+
 }
 .navbar ul {
     display: flex;
